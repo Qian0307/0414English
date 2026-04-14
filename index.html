@@ -15,10 +15,9 @@
       display: flex;
       align-items: flex-start;
       justify-content: center;
-      padding: 20px 16px 32px;
+      padding: 20px 16px 36px;
     }
 
-    /* ── App Wrapper ────────────────────────────────────────────── */
     .app { width: 100%; max-width: 580px; }
 
     /* ── Page Title ─────────────────────────────────────────────── */
@@ -31,96 +30,64 @@
 
     /* ── Card ───────────────────────────────────────────────────── */
     .card {
-      background: #fff;
-      border-radius: 28px;
+      background: #fff; border-radius: 28px;
       padding: 28px 26px 22px;
       box-shadow: 0 24px 64px rgba(0,0,0,.22);
-      position: relative;
-      overflow: hidden;   /* keeps toast clipped to card */
+      position: relative; overflow: hidden;
     }
 
     /* ════════════════════════════════════════════════════════════
        START SCREEN
     ═════════════════════════════════════════════════════════════ */
     .start-heading {
-      text-align: center;
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: #1e1b4b;
-      margin-bottom: 18px;
+      text-align: center; font-size: 1.15rem; font-weight: 800;
+      color: #1e1b4b; margin-bottom: 18px;
     }
     .start-heading span {
-      font-size: .82rem;
-      color: #888;
-      font-weight: 500;
-      display: block;
-      margin-top: 3px;
+      font-size: .82rem; color: #888; font-weight: 500;
+      display: block; margin-top: 3px;
     }
 
-    /* Difficulty grid: 3 columns */
     .diff-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-      margin-bottom: 10px;
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 10px; margin-bottom: 10px;
     }
-
     .diff-card {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 5px;
-      padding: 16px 8px 14px;
-      border: 2.5px solid #e5e7eb;
-      border-radius: 18px;
-      cursor: pointer;
-      background: #fafafa;
+      display: flex; flex-direction: column; align-items: center; gap: 5px;
+      padding: 16px 8px 14px; border: 2.5px solid #e5e7eb; border-radius: 18px;
+      cursor: pointer; background: #fafafa;
       transition: transform .18s, border-color .18s, background .18s, box-shadow .18s;
-      text-align: center;
-      user-select: none;
+      text-align: center; user-select: none;
     }
-    .diff-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 22px rgba(108,99,255,.18);
-    }
+    .diff-card:hover { transform: translateY(-3px); box-shadow: 0 8px 22px rgba(108,99,255,.15); }
     .diff-card.active { border-width: 3px; transform: translateY(-3px); }
-
     .diff-card .d-emoji { font-size: 1.9rem; line-height: 1; }
     .diff-card .d-name  { font-size: .88rem; font-weight: 800; }
     .diff-card .d-range { font-size: .7rem; color: #888; font-weight: 500; }
     .diff-card .d-sub   { font-size: .68rem; color: #bbb; }
 
-    /* individual level accent colours */
     .diff-lv1 { border-color: #bbf7d0; }
     .diff-lv1.active { border-color: #22c55e; background: #f0fdf4; box-shadow: 0 6px 20px rgba(34,197,94,.2); }
     .diff-lv1 .d-name { color: #16a34a; }
-
     .diff-lv2 { border-color: #99f6e4; }
     .diff-lv2.active { border-color: #14b8a6; background: #f0fdfa; box-shadow: 0 6px 20px rgba(20,184,166,.2); }
     .diff-lv2 .d-name { color: #0f766e; }
-
     .diff-lv3 { border-color: #bfdbfe; }
     .diff-lv3.active { border-color: #3b82f6; background: #eff6ff; box-shadow: 0 6px 20px rgba(59,130,246,.2); }
     .diff-lv3 .d-name { color: #1d4ed8; }
-
     .diff-lv4 { border-color: #fde68a; }
     .diff-lv4.active { border-color: #f59e0b; background: #fffbeb; box-shadow: 0 6px 20px rgba(245,158,11,.2); }
     .diff-lv4 .d-name { color: #b45309; }
-
     .diff-lv5 { border-color: #fed7aa; }
     .diff-lv5.active { border-color: #f97316; background: #fff7ed; box-shadow: 0 6px 20px rgba(249,115,22,.2); }
     .diff-lv5 .d-name { color: #c2410c; }
-
     .diff-lv6 { border-color: #e9d5ff; }
     .diff-lv6.active { border-color: #8b5cf6; background: #faf5ff; box-shadow: 0 6px 20px rgba(139,92,246,.2); }
     .diff-lv6 .d-name { color: #7c3aed; }
 
-    /* Auto card — spans full width */
     .diff-auto {
-      grid-column: 1 / -1;
-      flex-direction: row;
-      justify-content: flex-start;
-      gap: 14px;
+      grid-column: 1 / -1; flex-direction: row;
+      justify-content: flex-start; gap: 14px;
       padding: 16px 20px;
       border: 2.5px dashed #c7d2fe;
       background: linear-gradient(135deg, #f5f3ff, #eff6ff);
@@ -130,23 +97,18 @@
     .diff-auto .d-name  { font-size: .95rem; color: #6C63FF; text-align: left; }
     .diff-auto .d-range { color: #888; text-align: left; }
     .diff-auto.active {
-      border-style: solid;
-      border-color: #6C63FF;
+      border-style: solid; border-color: #6C63FF;
       background: linear-gradient(135deg, #ede9fe, #dbeafe);
       box-shadow: 0 6px 20px rgba(108,99,255,.22);
     }
 
-    /* Start button */
     .btn-start {
-      width: 100%; margin-top: 18px;
-      padding: 16px;
+      width: 100%; margin-top: 18px; padding: 16px;
       font-size: 1.1rem; font-weight: 800;
       background: linear-gradient(135deg, #6C63FF, #3B82F6);
-      color: #fff; border: none; border-radius: 16px;
-      cursor: pointer;
+      color: #fff; border: none; border-radius: 16px; cursor: pointer;
       box-shadow: 0 4px 18px rgba(108,99,255,.35);
-      transition: transform .15s, box-shadow .15s, opacity .15s;
-      font-family: inherit;
+      transition: transform .15s, box-shadow .15s, opacity .15s; font-family: inherit;
     }
     .btn-start:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(108,99,255,.45); }
     .btn-start:disabled { opacity: .4; cursor: default; }
@@ -158,21 +120,16 @@
     /* Status bar */
     .status-bar {
       display: flex; align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap; gap: 6px;
+      justify-content: space-between; flex-wrap: wrap; gap: 6px;
       margin-bottom: 12px;
     }
     .progress-text { font-size: .82rem; font-weight: 700; color: #555; }
-
     .badge {
-      display: inline-block; padding: 3px 11px;
-      border-radius: 20px; font-size: .75rem; font-weight: 700; color: #fff;
+      display: inline-flex; align-items: center; gap: 3px;
+      padding: 3px 11px; border-radius: 20px;
+      font-size: .75rem; font-weight: 700; color: #fff;
     }
-    .badge-normal    { background: #3B82F6; }
-    .badge-dictation { background: #8b5cf6; }
-
-    /* Difficulty badge colours match card colours */
-    .dbadge { display: inline-flex; align-items: center; gap: 4px; }
+    .badge-mode { background: #64748b; }
     .dbadge.lv1 { background: #22c55e; }
     .dbadge.lv2 { background: #14b8a6; }
     .dbadge.lv3 { background: #3b82f6; }
@@ -184,7 +141,7 @@
     /* Progress bar */
     .progress-track {
       background: #f0f0f0; border-radius: 8px;
-      height: 7px; overflow: hidden; margin-bottom: 20px;
+      height: 7px; overflow: hidden; margin-bottom: 18px;
     }
     .progress-fill {
       height: 100%; border-radius: 8px;
@@ -194,45 +151,35 @@
 
     /* Auto mode streak indicator */
     .streak-bar {
-      display: none;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      margin-bottom: 14px;
+      display: none; align-items: center; justify-content: center;
+      gap: 8px; margin-bottom: 12px;
     }
     .streak-bar.visible { display: flex; }
-    .streak-label { font-size: .75rem; color: #888; font-weight: 600; }
+    .streak-label { font-size: .74rem; color: #888; font-weight: 600; }
     .streak-dots { display: flex; gap: 5px; }
     .streak-dot {
-      width: 10px; height: 10px; border-radius: 50%;
-      background: #e5e7eb;
+      width: 10px; height: 10px; border-radius: 50%; background: #e5e7eb;
       transition: background .3s, transform .2s;
     }
-    .streak-dot.lit-correct  { background: #22c55e; transform: scale(1.2); }
-    .streak-dot.lit-wrong    { background: #ef4444; transform: scale(1.2); }
+    .streak-dot.lit-correct { background: #22c55e; transform: scale(1.25); }
+    .streak-dot.lit-wrong   { background: #ef4444; transform: scale(1.25); }
 
     /* Number display */
     .number-display {
-      text-align: center; margin: 8px 0 24px;
-      min-height: 110px;
-      display: flex; align-items: center; justify-content: center;
+      text-align: center; margin: 6px 0 20px;
+      min-height: 100px; display: flex; align-items: center; justify-content: center;
     }
     .number-box {
       background: linear-gradient(145deg, #f0f4ff, #e6edff);
       border: 3px solid #c7d2fe; border-radius: 22px;
-      padding: 20px 48px;
-      font-weight: 900; color: #1e1b4b;
+      padding: 18px 44px; font-weight: 900; color: #1e1b4b;
       box-shadow: inset 0 2px 10px rgba(99,102,241,.08);
-      line-height: 1.15;
-      animation: popIn .3s ease;
-      word-break: break-word;
-      max-width: 100%;
+      line-height: 1.15; animation: popIn .3s ease;
+      word-break: break-word; max-width: 100%;
     }
 
     /* Dictation display */
-    .dictation-box {
-      display: flex; flex-direction: column; align-items: center; gap: 10px;
-    }
+    .dictation-box { display: flex; flex-direction: column; align-items: center; gap: 10px; }
     .dictation-icon { font-size: 4rem; animation: bob .65s ease infinite alternate; }
     @keyframes bob {
       from { transform: translateY(0); }
@@ -245,11 +192,9 @@
       display: inline-flex; align-items: center; gap: 7px;
       background: linear-gradient(135deg, #8b5cf6, #6C63FF);
       color: #fff; border: none; border-radius: 50px;
-      padding: 11px 24px; font-size: .95rem; font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 4px 16px rgba(139,92,246,.35);
-      transition: transform .15s, box-shadow .15s;
-      font-family: inherit;
+      padding: 11px 24px; font-size: .92rem; font-weight: 700;
+      cursor: pointer; box-shadow: 0 4px 16px rgba(139,92,246,.35);
+      transition: transform .15s, box-shadow .15s; font-family: inherit;
     }
     .btn-replay:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(139,92,246,.45); }
     .btn-replay.speaking { animation: pulseSpeaker .5s ease infinite alternate; }
@@ -258,32 +203,25 @@
       to   { box-shadow: 0 4px 30px rgba(139,92,246,.75); }
     }
 
-    /* Answer input */
+    /* ── TYPING mode: input + submit ───────────────────────────── */
     .input-wrap { margin-bottom: 12px; }
     .answer-input {
-      width: 100%; padding: 15px 18px;
-      font-size: 1.2rem;
+      width: 100%; padding: 15px 18px; font-size: 1.2rem;
       border: 3px solid #e5e7eb; border-radius: 16px;
-      outline: none; background: #fafafa; color: #111;
-      font-family: inherit;
-      transition: border-color .2s, background .2s;
-      -webkit-appearance: none;
+      outline: none; background: #fafafa; color: #111; font-family: inherit;
+      transition: border-color .2s, background .2s; -webkit-appearance: none;
     }
     .answer-input:focus   { border-color: #6C63FF; background: #fff; }
     .answer-input.correct   { border-color: #22c55e; background: #f0fdf4; }
     .answer-input.incorrect { border-color: #ef4444; background: #fff5f5; }
 
-    /* Submit button (full width, no skip) */
     .btn-submit {
-      width: 100%; padding: 15px;
-      font-size: 1.05rem; font-weight: 800;
+      width: 100%; padding: 15px; font-size: 1.05rem; font-weight: 800;
       background: linear-gradient(135deg, #6C63FF, #3B82F6);
-      color: #fff; border: none; border-radius: 16px;
-      cursor: pointer;
+      color: #fff; border: none; border-radius: 16px; cursor: pointer;
       box-shadow: 0 4px 16px rgba(108,99,255,.3);
       transition: transform .15s, box-shadow .15s, background .2s;
-      font-family: inherit;
-      margin-bottom: 12px;
+      font-family: inherit; margin-bottom: 12px;
     }
     .btn-submit:hover { transform: translateY(-2px); box-shadow: 0 6px 22px rgba(108,99,255,.4); }
     .btn-submit:active { transform: translateY(0); }
@@ -292,7 +230,60 @@
       box-shadow: 0 4px 16px rgba(239,68,68,.28);
     }
 
-    /* Feedback */
+    /* ── MULTIPLE CHOICE mode ───────────────────────────────────── */
+    .choices-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 10px; margin-bottom: 12px;
+    }
+    .choices-grid.single-col { grid-template-columns: 1fr; }
+
+    .choice-btn {
+      display: flex; align-items: center; gap: 10px;
+      padding: 13px 14px; border: 2.5px solid #e5e7eb;
+      border-radius: 16px; background: #fafafa;
+      cursor: pointer; font-family: inherit;
+      transition: transform .15s, border-color .15s, background .15s, box-shadow .15s;
+      text-align: left;
+    }
+    .choice-btn:hover:not(.disabled):not(.correct):not(.incorrect) {
+      border-color: #6C63FF; background: #f0f0ff;
+      transform: translateY(-2px); box-shadow: 0 4px 12px rgba(108,99,255,.15);
+    }
+    .choice-letter {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 30px; height: 30px; border-radius: 9px;
+      background: #e5e7eb; font-size: .82rem; font-weight: 800;
+      color: #555; flex-shrink: 0; transition: background .15s, color .15s;
+    }
+    .choice-word {
+      font-size: .9rem; font-weight: 600; color: #333;
+      word-break: break-word; line-height: 1.3;
+    }
+
+    /* Correct choice */
+    .choice-btn.correct { border-color: #22c55e; background: #f0fdf4; }
+    .choice-btn.correct .choice-letter { background: #22c55e; color: #fff; }
+    .choice-btn.correct .choice-word   { color: #166534; }
+
+    /* Incorrect (clicked wrong) */
+    .choice-btn.incorrect { border-color: #ef4444; background: #fff5f5; }
+    .choice-btn.incorrect .choice-letter { background: #ef4444; color: #fff; }
+    .choice-btn.incorrect .choice-word   { color: #991b1b; }
+
+    /* Disabled after answer */
+    .choice-btn.disabled { opacity: .45; cursor: default; transform: none !important; }
+
+    /* Shake for wrong click */
+    @keyframes shake {
+      0%,100% { transform: translateX(0); }
+      20%      { transform: translateX(-6px); }
+      40%      { transform: translateX(6px); }
+      60%      { transform: translateX(-4px); }
+      80%      { transform: translateX(3px); }
+    }
+    .choice-btn.shake { animation: shake .38s ease; }
+
+    /* ── Feedback ───────────────────────────────────────────────── */
     .feedback {
       display: none; text-align: center;
       padding: 13px 16px; border-radius: 14px;
@@ -302,40 +293,36 @@
     .feedback.correct-fb   { background: #f0fdf4; color: #166534; border: 2px solid #bbf7d0; }
     .feedback.incorrect-fb { background: #fff5f5; color: #991b1b; border: 2px solid #fecaca; }
 
-    @keyframes popIn {
-      0%   { transform: scale(.82); opacity: 0; }
-      70%  { transform: scale(1.04); }
-      100% { transform: scale(1); opacity: 1; }
+    /* ── Mode Tab Bar ───────────────────────────────────────────── */
+    .mode-tabs {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 5px; background: #f4f4f5; padding: 4px;
+      border-radius: 14px; margin-bottom: 10px;
     }
-
-    /* Mode toggle */
-    .btn-mode {
-      width: 100%; padding: 12px;
-      font-size: .9rem; font-weight: 700;
+    .mode-tab {
+      padding: 9px 2px; font-size: .76rem; font-weight: 700;
+      border: none; border-radius: 10px; background: transparent;
+      color: #888; cursor: pointer; transition: all .18s;
+      font-family: inherit; line-height: 1.3; text-align: center;
+    }
+    .mode-tab .tab-icon { display: block; font-size: 1rem; }
+    .mode-tab .tab-label { display: block; margin-top: 2px; }
+    .mode-tab.active {
       background: #fff; color: #6C63FF;
-      border: 2px solid #c7d2fe; border-radius: 14px;
-      cursor: pointer;
-      transition: background .15s, color .15s, border-color .15s;
-      font-family: inherit; margin-bottom: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.1);
     }
-    .btn-mode:hover { background: #f0f0ff; }
-    .btn-mode.dictation { background: #8b5cf6; color: #fff; border-color: #8b5cf6; }
-    .btn-mode.dictation:hover { background: #7c3aed; }
 
     /* Score footer */
     .score-footer {
-      text-align: center; font-size: .78rem;
-      color: #9ca3af; font-weight: 600;
+      text-align: center; font-size: .78rem; color: #9ca3af; font-weight: 600;
     }
 
     /* ── Level change Toast ─────────────────────────────────────── */
     .level-toast {
       position: absolute; top: 0; left: 0; right: 0;
-      padding: 14px 20px;
-      text-align: center;
-      font-size: 1rem; font-weight: 800;
-      border-radius: 28px 28px 0 0;
-      pointer-events: none;
+      padding: 13px 20px; text-align: center;
+      font-size: .95rem; font-weight: 800;
+      border-radius: 28px 28px 0 0; pointer-events: none;
       transform: translateY(-100%);
       transition: transform .35s cubic-bezier(.34,1.56,.64,1);
       z-index: 10;
@@ -343,6 +330,12 @@
     .level-toast.show { transform: translateY(0); }
     .level-toast.up   { background: linear-gradient(90deg,#22c55e,#16a34a); color:#fff; }
     .level-toast.down { background: linear-gradient(90deg,#f59e0b,#ef4444); color:#fff; }
+
+    @keyframes popIn {
+      0%   { transform: scale(.82); opacity: 0; }
+      70%  { transform: scale(1.04); }
+      100% { transform: scale(1); opacity: 1; }
+    }
 
     /* ════════════════════════════════════════════════════════════
        RESULTS SCREEN
@@ -355,11 +348,11 @@
     .results-pct    { font-size: .95rem; color: #6b7280; margin-bottom: 5px; }
     .results-msg    { font-size: 1rem; color: #374151; font-weight: 600; margin-bottom: 20px; }
     .results-detail {
-      display: flex; justify-content: center; gap: 32px; margin-bottom: 22px;
+      display: flex; justify-content: center; gap: 36px; margin-bottom: 22px;
     }
     .stat .num { font-size: 1.55rem; font-weight: 800; }
     .stat .lbl { font-size: .78rem; color: #9ca3af; margin-top: 2px; }
-    .stat-correct .num  { color: #22c55e; }
+    .stat-correct .num   { color: #22c55e; }
     .stat-incorrect .num { color: #ef4444; }
 
     .results-btn-row { display: flex; gap: 10px; }
@@ -370,21 +363,22 @@
       box-shadow: 0 4px 18px rgba(108,99,255,.35);
       transition: transform .15s, box-shadow .15s; font-family: inherit;
     }
-    .btn-restart:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(108,99,255,.45); }
+    .btn-restart:hover { transform: translateY(-2px); }
     .btn-change-diff {
       flex: 1; padding: 15px; font-size: 1rem; font-weight: 700;
       background: #fff; color: #6C63FF;
-      border: 2px solid #c7d2fe; border-radius: 16px; cursor: pointer;
-      transition: background .15s; font-family: inherit;
+      border: 2px solid #c7d2fe; border-radius: 16px;
+      cursor: pointer; transition: background .15s; font-family: inherit;
     }
     .btn-change-diff:hover { background: #f0f0ff; }
 
     /* ── Responsive ─────────────────────────────────────────────── */
     @media (max-width: 460px) {
-      .card { padding: 20px 16px 18px; }
+      .card { padding: 20px 15px 18px; }
       .diff-grid { grid-template-columns: repeat(2, 1fr); }
       .diff-auto { grid-column: 1 / -1; }
       .page-title h1 { font-size: 1.5rem; }
+      .mode-tabs { grid-template-columns: repeat(2, 1fr); }
     }
   </style>
 </head>
@@ -397,8 +391,6 @@
   </div>
 
   <div class="card" id="mainCard">
-
-    <!-- ── 升/降級 Toast ──────────────────────────────────────── -->
     <div id="levelToast" class="level-toast"></div>
 
     <!-- ══════════════════════════════════════════════════════════
@@ -407,66 +399,55 @@
     <div id="startScreen">
       <div class="start-heading">
         選擇難度
-        <span>點選一個難度，再按「開始練習」</span>
+        <span>點選難度後按「開始練習」</span>
       </div>
-
       <div class="diff-grid">
-        <!-- Level 1 -->
         <div class="diff-card diff-lv1" onclick="selectDiff(0)">
           <div class="d-emoji">🌱</div>
           <div class="d-name">入門</div>
           <div class="d-range">1 ~ 10</div>
           <div class="d-sub">個位數</div>
         </div>
-        <!-- Level 2 -->
         <div class="diff-card diff-lv2" onclick="selectDiff(1)">
           <div class="d-emoji">🌿</div>
           <div class="d-name">初級</div>
           <div class="d-range">11 ~ 20</div>
           <div class="d-sub">青少年數</div>
         </div>
-        <!-- Level 3 -->
         <div class="diff-card diff-lv3" onclick="selectDiff(2)">
           <div class="d-emoji">🔵</div>
           <div class="d-name">中級</div>
           <div class="d-range">1 ~ 100</div>
           <div class="d-sub">兩位數</div>
         </div>
-        <!-- Level 4 -->
         <div class="diff-card diff-lv4" onclick="selectDiff(3)">
           <div class="d-emoji">⭐</div>
           <div class="d-name">進階</div>
           <div class="d-range">1 ~ 1,000</div>
           <div class="d-sub">三位數</div>
         </div>
-        <!-- Level 5 -->
         <div class="diff-card diff-lv5" onclick="selectDiff(4)">
           <div class="d-emoji">🔥</div>
           <div class="d-name">高手</div>
           <div class="d-range">1 ~ 10,000</div>
           <div class="d-sub">四位數</div>
         </div>
-        <!-- Level 6 -->
         <div class="diff-card diff-lv6" onclick="selectDiff(5)">
           <div class="d-emoji">👑</div>
           <div class="d-name">大師</div>
           <div class="d-range">1 ~ 1億</div>
           <div class="d-sub">千萬級</div>
         </div>
-        <!-- Auto -->
         <div class="diff-card diff-auto" onclick="selectDiff(6)">
           <div class="auto-left">🚀</div>
           <div class="auto-right">
             <div class="d-name">自動進階模式</div>
-            <div class="d-range">從「入門」出發，答對 3 題連升一級，答錯 2 題連降一級</div>
+            <div class="d-range">從「入門」出發，連對 3 題升一級，連錯 2 題降一級</div>
           </div>
         </div>
       </div>
-
-      <button class="btn-start" id="startBtn" onclick="startGame()" disabled>
-        選擇難度後開始 →
-      </button>
-    </div><!-- /startScreen -->
+      <button class="btn-start" id="startBtn" onclick="startGame()" disabled>選擇難度後開始 →</button>
+    </div>
 
     <!-- ══════════════════════════════════════════════════════════
          GAME SCREEN
@@ -477,7 +458,7 @@
       <div class="status-bar">
         <span class="progress-text" id="progressText">第 1 題 / 共 100 題</span>
         <span class="badge dbadge lv1" id="diffBadge">🌱 入門</span>
-        <span class="badge badge-normal" id="modeBadge">一般模式</span>
+        <span class="badge badge-mode" id="modeBadge">📝 拼寫</span>
       </div>
 
       <!-- 進度條 -->
@@ -485,40 +466,56 @@
         <div class="progress-fill" id="progressFill" style="width:0%"></div>
       </div>
 
-      <!-- 自動模式連續進度指示器 -->
+      <!-- 自動模式連續進度點 -->
       <div class="streak-bar" id="streakBar">
-        <span class="streak-label" id="streakLabel">連對</span>
+        <span class="streak-label" id="streakLabel"></span>
         <div class="streak-dots" id="streakDots"></div>
       </div>
 
       <!-- 數字 / 聽寫顯示 -->
       <div class="number-display" id="numberDisplay"></div>
 
-      <!-- 輸入框 -->
-      <div class="input-wrap">
+      <!-- 輸入框（拼寫模式才顯示） -->
+      <div class="input-wrap" id="typingArea">
         <input
-          id="answerInput"
-          class="answer-input"
-          type="text"
+          id="answerInput" class="answer-input" type="text"
           placeholder="請輸入英文拼寫，例如：forty-seven"
-          autocomplete="off" autocorrect="off"
-          autocapitalize="off" spellcheck="false"
+          autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"
         />
       </div>
 
-      <!-- 確認按鈕（全寬，無跳過） -->
+      <!-- 送出按鈕（拼寫模式才顯示） -->
       <button class="btn-submit" id="submitBtn" onclick="handleSubmit()">確認答案 ✓</button>
 
-      <!-- 回饋 -->
+      <!-- 選擇題選項（選擇模式才顯示） -->
+      <div class="choices-grid" id="choicesGrid" style="display:none"></div>
+
+      <!-- 回饋訊息 -->
       <div class="feedback" id="feedback"></div>
 
-      <!-- 模式切換 -->
-      <button class="btn-mode" id="modeBtn" onclick="toggleMode()">🎧 切換到「聽寫模式」</button>
+      <!-- 模式切換標籤頁 -->
+      <div class="mode-tabs">
+        <button class="mode-tab active" onclick="setMode(0)">
+          <span class="tab-icon">📝</span>
+          <span class="tab-label">拼寫</span>
+        </button>
+        <button class="mode-tab" onclick="setMode(1)">
+          <span class="tab-icon">🎧</span>
+          <span class="tab-label">聽寫</span>
+        </button>
+        <button class="mode-tab" onclick="setMode(2)">
+          <span class="tab-icon">🎯</span>
+          <span class="tab-label">選擇題</span>
+        </button>
+        <button class="mode-tab" onclick="setMode(3)">
+          <span class="tab-icon">🎧🎯</span>
+          <span class="tab-label">聽力選擇</span>
+        </button>
+      </div>
 
       <!-- 分數 -->
       <div class="score-footer" id="scoreFooter">答對：0 ｜ 答錯：0</div>
-
-    </div><!-- /gameScreen -->
+    </div>
 
     <!-- ══════════════════════════════════════════════════════════
          RESULTS SCREEN
@@ -527,8 +524,8 @@
       <div class="results-emoji" id="resEmoji">🎉</div>
       <div class="results-title">練習完成！</div>
       <div class="results-score" id="resScore">—</div>
-      <div class="results-pct"  id="resPct"></div>
-      <div class="results-msg"  id="resMsg"></div>
+      <div class="results-pct"   id="resPct"></div>
+      <div class="results-msg"   id="resMsg"></div>
       <div class="results-detail">
         <div class="stat stat-correct">
           <div class="num" id="resCorrect">0</div>
@@ -553,7 +550,7 @@
    英文數字拼寫練習  ·  Pure HTML/CSS/JS  ·  Single file
    ================================================================ */
 
-/* ── 1. 數字轉英文（動態，遞迴，支援 0 ~ 999,999,999） ─────── */
+/* ── 1. 數字轉英文（遞迴，支援 0 ~ 999,999,999） ────────────── */
 const ONES = [
   'zero','one','two','three','four','five','six','seven','eight','nine',
   'ten','eleven','twelve','thirteen','fourteen','fifteen',
@@ -570,31 +567,25 @@ function numberToWords(n) {
   }
   if (n < 1000) {
     const h = Math.floor(n / 100), rest = n % 100;
-    return rest === 0
-      ? ONES[h] + ' hundred'
-      : ONES[h] + ' hundred ' + numberToWords(rest);
+    return rest === 0 ? ONES[h] + ' hundred'
+                      : ONES[h] + ' hundred ' + numberToWords(rest);
   }
   if (n < 1_000_000) {
     const k = Math.floor(n / 1000), rest = n % 1000;
-    return rest === 0
-      ? numberToWords(k) + ' thousand'
-      : numberToWords(k) + ' thousand ' + numberToWords(rest);
+    return rest === 0 ? numberToWords(k) + ' thousand'
+                      : numberToWords(k) + ' thousand ' + numberToWords(rest);
   }
-  // millions — handles up to 100,000,000 (one hundred million)
   const m = Math.floor(n / 1_000_000), rest = n % 1_000_000;
-  return rest === 0
-    ? numberToWords(m) + ' million'
-    : numberToWords(m) + ' million ' + numberToWords(rest);
+  return rest === 0 ? numberToWords(m) + ' million'
+                    : numberToWords(m) + ' million ' + numberToWords(rest);
 }
 
-/* ── 2. 答案正規化（大小寫、空格、連字號一律容許） ─────────── */
+/* ── 2. 正規化（大小寫、空格、連字號容許） ──────────────────── */
 function normalize(str) {
-  return str.toLowerCase().trim()
-    .replace(/-/g, ' ')
-    .replace(/\s+/g, ' ');
+  return str.toLowerCase().trim().replace(/-/g, ' ').replace(/\s+/g, ' ');
 }
 
-/* ── 3. 難度設定表 ───────────────────────────────────────────── */
+/* ── 3. 難度設定 ────────────────────────────────────────────── */
 const DIFFICULTIES = [
   { id:0, emoji:'🌱', name:'入門',   range:[1,10],        badgeClass:'lv1' },
   { id:1, emoji:'🌿', name:'初級',   range:[11,20],       badgeClass:'lv2' },
@@ -603,60 +594,115 @@ const DIFFICULTIES = [
   { id:4, emoji:'🔥', name:'高手',   range:[1,10000],     badgeClass:'lv5' },
   { id:5, emoji:'👑', name:'大師',   range:[1,100000000], badgeClass:'lv6' },
 ];
-// 自動模式 id = 6
-const AUTO_DIFF = { id:6, emoji:'🚀', name:'自動進階', range:null, badgeClass:'auto' };
 
-/* ── 4. 隨機產生一個數字（含端點） ─────────────────────────── */
-function randInRange([min, max]) {
+/* ── 4. 隨機數（含端點） ────────────────────────────────────── */
+function randIn([min, max]) {
   return Math.floor(Math.random() * (max - min + 1)) + min;
 }
 
-/* ── 5. TTS ─────────────────────────────────────────────────── */
+/* ── 5. 洗牌 ───────────────────────────────────────────────── */
+function shuffle(arr) {
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+/* ── 6. 產生選擇題的 4 個選項（1 正確 + 3 干擾） ───────────── */
+function generateChoices(correctNum, rangeMin, rangeMax) {
+  const used = new Set([correctNum]);
+  const candidates = [];
+
+  // 策略 A：±1 ~ ±8（小範圍鄰近數）
+  for (let d = 1; d <= 8; d++) {
+    if (correctNum + d <= rangeMax) candidates.push(correctNum + d);
+    if (correctNum - d >= rangeMin) candidates.push(correctNum - d);
+  }
+  // 策略 B：±10, ±20, ±100（十位、百位偏差）
+  for (const delta of [10,-10,20,-20,100,-100,1000,-1000]) {
+    const c = correctNum + delta;
+    if (c >= rangeMin && c <= rangeMax) candidates.push(c);
+  }
+  // 策略 C：改變某一位數字
+  const s = String(correctNum);
+  for (let pos = 0; pos < s.length; pos++) {
+    for (let d = 0; d <= 9; d++) {
+      if (String(d) === s[pos]) continue;
+      const c = parseInt(s.slice(0, pos) + d + s.slice(pos + 1));
+      if (!isNaN(c) && c >= rangeMin && c <= rangeMax && c !== correctNum) candidates.push(c);
+    }
+  }
+  // 策略 D：範圍內隨機填補
+  for (let i = 0; i < 30; i++) candidates.push(randIn([rangeMin, rangeMax]));
+
+  shuffle(candidates);
+  const distractors = [];
+  for (const c of candidates) {
+    if (!used.has(c) && distractors.length < 3) { used.add(c); distractors.push(c); }
+    if (distractors.length === 3) break;
+  }
+  // 強制補足（理論上不會到這裡，除非範圍極小）
+  let tries = 0;
+  while (distractors.length < 3 && tries++ < 500) {
+    const c = randIn([rangeMin, rangeMax]);
+    if (!used.has(c)) { used.add(c); distractors.push(c); }
+  }
+
+  return shuffle([correctNum, ...distractors]);
+}
+
+/* ── 7. TTS ─────────────────────────────────────────────────── */
 function speak(text) {
   if (!window.speechSynthesis) return;
   window.speechSynthesis.cancel();
   const utt = new SpeechSynthesisUtterance(text);
-  utt.lang  = 'en-US';
-  utt.rate  = 0.82;
-  utt.pitch = 1.05;
+  utt.lang = 'en-US'; utt.rate = 0.82; utt.pitch = 1.05;
   const voices = window.speechSynthesis.getVoices();
   const enVoice = voices.find(v => /^en(-US|-GB|-AU)?$/i.test(v.lang))
                || voices.find(v => v.lang.startsWith('en'));
   if (enVoice) utt.voice = enVoice;
-  utt.onstart = () => { const b = document.getElementById('replayBtn'); if(b) b.classList.add('speaking'); };
-  utt.onend = utt.onerror = () => { const b = document.getElementById('replayBtn'); if(b) b.classList.remove('speaking'); };
+  utt.onstart = () => { const b = document.getElementById('replayBtn'); if (b) b.classList.add('speaking'); };
+  utt.onend = utt.onerror = () => { const b = document.getElementById('replayBtn'); if (b) b.classList.remove('speaking'); };
   window.speechSynthesis.speak(utt);
 }
 
-/* ── 6. 遊戲狀態 ────────────────────────────────────────────── */
-let selectedDiffId  = -1;     // 使用者在開始畫面選的難度 id
-let isAutoMode      = false;
-let autoLevelIdx    = 0;      // 自動模式當前指向 DIFFICULTIES 的 index
-let consCorrect     = 0;      // 連對計數（自動模式）
-let consWrong       = 0;      // 連錯計數（自動模式）
-const STREAK_UP     = 3;      // 連對幾題升級
-const STREAK_DOWN   = 2;      // 連錯幾題降級
+/* ── 8. 遊戲狀態 ────────────────────────────────────────────── */
+/*
+  gameMode: 0 = 📝拼寫  1 = 🎧聽寫  2 = 🎯選擇題  3 = 🎧🎯聽力選擇
+  isDictation  = gameMode === 1 || gameMode === 3
+  isMC         = gameMode === 2 || gameMode === 3
+*/
+let selectedDiffId = -1;
+let isAutoMode     = false;
+let autoLevelIdx   = 0;
+let consCorrect    = 0;
+let consWrong      = 0;
+const STREAK_UP    = 3;
+const STREAK_DOWN  = 2;
 
-let isDictation     = false;
-let questionNum     = 0;      // 已出題數（1-based）
-let currentNumber   = 0;      // 本題數字
-let correctCnt      = 0;
-let incorrectCnt    = 0;
-let qAnswered       = false;  // 本題是否已計分
+let gameMode       = 0;
+let questionNum    = 0;
+let currentNumber  = 0;
+let currentChoices = [];   // 4 numbers for current MC question
+let correctCnt     = 0;
+let incorrectCnt   = 0;
+let qAnswered      = false;
 
-/* ── 7. 開始畫面：選擇難度 ──────────────────────────────────── */
+/* Derived helpers */
+const isDictation = () => gameMode === 1 || gameMode === 3;
+const isMC        = () => gameMode === 2 || gameMode === 3;
+
+/* ── 9. 開始畫面：選難度 ─────────────────────────────────────── */
 function selectDiff(id) {
   selectedDiffId = id;
-  // 高亮選中的卡片
-  document.querySelectorAll('.diff-card').forEach((el, i) => {
-    el.classList.toggle('active', i === id);
-  });
+  document.querySelectorAll('.diff-card').forEach((el, i) => el.classList.toggle('active', i === id));
   const btn = document.getElementById('startBtn');
-  btn.disabled   = false;
+  btn.disabled = false;
   btn.textContent = '開始練習 →';
 }
 
-/* ── 8. 開始遊戲 ────────────────────────────────────────────── */
+/* ── 10. 開始遊戲 ───────────────────────────────────────────── */
 function startGame() {
   if (selectedDiffId < 0) return;
   isAutoMode  = selectedDiffId === 6;
@@ -665,31 +711,25 @@ function startGame() {
   questionNum = 0;
   correctCnt  = incorrectCnt = 0;
   qAnswered   = false;
-  isDictation = false;
 
-  // 重設模式按鈕
-  const modeBtn = document.getElementById('modeBtn');
-  modeBtn.textContent = '🎧 切換到「聽寫模式」';
-  modeBtn.className   = 'btn-mode';
+  // 重設模式標籤到「拼寫」
+  gameMode = 0;
+  syncModeTabs();
 
-  show('gameScreen');
-  hide('startScreen');
-  hide('resultsScreen');
-
+  hide('startScreen'); show('gameScreen'); hide('resultsScreen');
   updateScore();
   nextQuestion();
 }
 
-/* ── 9. 產生下一題 ──────────────────────────────────────────── */
+/* ── 11. 下一題 ─────────────────────────────────────────────── */
 function nextQuestion() {
   if (questionNum >= 100) { showResults(); return; }
-
   qAnswered = false;
   questionNum++;
 
-  // 決定本題範圍
-  const diff  = isAutoMode ? DIFFICULTIES[autoLevelIdx] : DIFFICULTIES[selectedDiffId];
-  currentNumber = randInRange(diff.range);
+  const diff    = isAutoMode ? DIFFICULTIES[autoLevelIdx] : DIFFICULTIES[selectedDiffId];
+  const [rMin, rMax] = diff.range;
+  currentNumber = randIn(diff.range);
 
   // 進度
   document.getElementById('progressText').textContent = `第 ${questionNum} 題 / 共 100 題`;
@@ -701,88 +741,142 @@ function nextQuestion() {
   db.className   = `badge dbadge ${diff.badgeClass}`;
 
   // 模式徽章
-  const mb = document.getElementById('modeBadge');
-  mb.textContent = isDictation ? '聽寫模式' : '一般模式';
-  mb.className   = isDictation ? 'badge badge-dictation' : 'badge badge-normal';
+  const modeNames = ['📝 拼寫','🎧 聽寫','🎯 選擇題','🎧🎯 聽力選擇'];
+  document.getElementById('modeBadge').textContent = modeNames[gameMode];
 
-  // 連續進度指示器（自動模式才顯示）
+  // 連續點顯示（自動模式）
   renderStreakBar();
 
-  // 數字顯示
+  // 數字 / 聽寫顯示
+  renderNumberDisplay();
+
+  // 選擇題 / 拼寫 UI
+  if (isMC()) {
+    currentChoices = generateChoices(currentNumber, rMin, rMax);
+    renderChoices();
+    showEl('choicesGrid'); hideEl('typingArea'); hideEl('submitBtn');
+  } else {
+    hideEl('choicesGrid'); showEl('typingArea'); showEl('submitBtn');
+    resetTypingUI();
+  }
+
+  hideFeedback();
+}
+
+/* 切換模式時用同一數字重新渲染（不增加題號） */
+function rerenderQuestion() {
+  const diff    = isAutoMode ? DIFFICULTIES[autoLevelIdx] : DIFFICULTIES[selectedDiffId];
+  const [rMin, rMax] = diff.range;
+
+  document.getElementById('modeBadge').textContent =
+    ['📝 拼寫','🎧 聽寫','🎯 選擇題','🎧🎯 聽力選擇'][gameMode];
+
+  renderNumberDisplay();
+
+  if (isMC()) {
+    currentChoices = generateChoices(currentNumber, rMin, rMax);
+    renderChoices();
+    showEl('choicesGrid'); hideEl('typingArea'); hideEl('submitBtn');
+  } else {
+    hideEl('choicesGrid'); showEl('typingArea'); showEl('submitBtn');
+    resetTypingUI();
+  }
+  hideFeedback();
+}
+
+/* ── 12. 渲染數字 / 聽寫顯示 ───────────────────────────────── */
+function renderNumberDisplay() {
   const display = document.getElementById('numberDisplay');
-  if (isDictation) {
+  if (isDictation()) {
     display.innerHTML = `
       <div class="dictation-box">
         <div class="dictation-icon">🎧</div>
-        <div class="dictation-hint">仔細聆聽，輸入你聽到的英文數字</div>
+        <div class="dictation-hint">仔細聆聽，${isMC() ? '選出正確的拼法' : '輸入英文數字'}</div>
         <button class="btn-replay" id="replayBtn" onclick="replayAudio()">🔊&nbsp;重播音訊</button>
       </div>`;
     setTimeout(() => speak(numberToWords(currentNumber)), 340);
   } else {
-    // 數字字元數越多字體越小
     const fs = fontSizeFor(currentNumber);
-    display.innerHTML = `<div class="number-box" style="font-size:${fs}">${currentNumber.toLocaleString()}</div>`;
+    display.innerHTML =
+      `<div class="number-box" style="font-size:${fs}">${currentNumber.toLocaleString()}</div>`;
+  }
+}
+
+/* ── 13. 渲染選擇題選項 ─────────────────────────────────────── */
+const LETTERS = ['A','B','C','D'];
+
+function renderChoices() {
+  const grid = document.getElementById('choicesGrid');
+  // 長單字改單欄
+  const maxLen = Math.max(...currentChoices.map(n => numberToWords(n).length));
+  grid.className = maxLen > 26 ? 'choices-grid single-col' : 'choices-grid';
+
+  grid.innerHTML = currentChoices.map((num, i) => `
+    <button class="choice-btn" id="choice-${i}" onclick="selectChoice(${i})">
+      <span class="choice-letter">${LETTERS[i]}</span>
+      <span class="choice-word">${numberToWords(num)}</span>
+    </button>
+  `).join('');
+}
+
+/* ── 14. 選擇題點擊處理 ─────────────────────────────────────── */
+function selectChoice(idx) {
+  // 找出正確選項的 index
+  const correctIdx = currentChoices.indexOf(currentNumber);
+  const chosen     = currentChoices[idx];
+  const isRight    = chosen === currentNumber;
+
+  if (!qAnswered) {
+    isRight ? correctCnt++ : incorrectCnt++;
+    qAnswered = true;
+  }
+  updateScore();
+
+  // 鎖定所有按鈕
+  for (let i = 0; i < 4; i++) {
+    const btn = document.getElementById(`choice-${i}`);
+    if (!btn) continue;
+    btn.classList.add('disabled');
+    btn.onclick = null;
   }
 
-  // 清除輸入與回饋
-  const input = document.getElementById('answerInput');
-  input.value     = '';
-  input.className = 'answer-input';
+  if (isRight) {
+    document.getElementById(`choice-${idx}`).classList.add('correct');
+    showFeedback('correct', '✅ 答對了！太棒了！🎉');
+    if (isAutoMode) {
+      consWrong = 0; consCorrect++;
+      if (consCorrect >= STREAK_UP) { consCorrect = 0; levelUp(); return; }
+    }
+    setTimeout(nextQuestion, 800);
 
-  const submitBtn = document.getElementById('submitBtn');
-  submitBtn.textContent  = '確認答案 ✓';
-  submitBtn.className    = 'btn-submit';
-  submitBtn.dataset.mode = '';
-  submitBtn.onclick      = handleSubmit;
-
-  hideFeedback();
-  input.focus();
-}
-
-/* 根據數字位數決定字體大小 */
-function fontSizeFor(n) {
-  const len = String(n).length;
-  if (len <= 2)  return '5.5rem';
-  if (len <= 4)  return '4rem';
-  if (len <= 6)  return '2.8rem';
-  return '2.1rem';
-}
-
-/* ── 10. 渲染連續答題指示器 ─────────────────────────────────── */
-function renderStreakBar() {
-  const bar = document.getElementById('streakBar');
-  if (!isAutoMode) { bar.classList.remove('visible'); return; }
-  bar.classList.add('visible');
-
-  // 顯示「連對」還是「連錯」
-  const label = document.getElementById('streakLabel');
-  const dotsEl = document.getElementById('streakDots');
-
-  if (consCorrect > 0 || consWrong === 0) {
-    // 顯示連對點（綠色，共 STREAK_UP 個）
-    label.textContent = `再對 ${STREAK_UP - consCorrect} 題升一級`;
-    dotsEl.innerHTML = Array.from({ length: STREAK_UP }, (_, i) =>
-      `<div class="streak-dot ${i < consCorrect ? 'lit-correct' : ''}"></div>`
-    ).join('');
   } else {
-    // 顯示連錯點（紅色，共 STREAK_DOWN 個）
-    label.textContent = `再錯 ${STREAK_DOWN - consWrong} 題降一級`;
-    dotsEl.innerHTML = Array.from({ length: STREAK_DOWN }, (_, i) =>
-      `<div class="streak-dot ${i < consWrong ? 'lit-wrong' : ''}"></div>`
-    ).join('');
+    // 標紅錯誤選項、標綠正確選項
+    document.getElementById(`choice-${idx}`).classList.add('incorrect', 'shake');
+    document.getElementById(`choice-${correctIdx}`).classList.add('correct');
+    document.getElementById(`choice-${correctIdx}`).classList.remove('disabled');
+
+    const numHint = isDictation() ? `（數字：<strong>${currentNumber.toLocaleString()}</strong>）` : '';
+    showFeedback('incorrect',
+      `❌ 正確答案：<strong>${numberToWords(currentNumber)}</strong> ${numHint}`);
+
+    if (isAutoMode) {
+      consCorrect = 0; consWrong++;
+      if (consWrong >= STREAK_DOWN) { consWrong = 0; levelDown(); }
+    }
+    renderStreakBar();
+
+    // 下一題按鈕（複用 submitBtn）
+    showEl('submitBtn');
+    const sb = document.getElementById('submitBtn');
+    sb.textContent = '下一題 →'; sb.className = 'btn-submit next-mode';
+    sb.dataset.mode = 'next'; sb.onclick = () => { sb.dataset.mode = ''; nextQuestion(); };
   }
 }
 
-/* ── 11. 重播音訊 ───────────────────────────────────────────── */
-function replayAudio() {
-  speak(numberToWords(currentNumber));
-}
-
-/* ── 12. 提交答案 ───────────────────────────────────────────── */
+/* ── 15. 拼寫模式送出 ───────────────────────────────────────── */
 function handleSubmit() {
   const submitBtn = document.getElementById('submitBtn');
-  // 若按鈕已是「下一題」狀態，直接前進
-  if (submitBtn.dataset.mode === 'next') { nextQuestion(); return; }
+  if (submitBtn.dataset.mode === 'next') { submitBtn.dataset.mode = ''; nextQuestion(); return; }
 
   const input      = document.getElementById('answerInput');
   const userAnswer = input.value.trim();
@@ -796,15 +890,9 @@ function handleSubmit() {
     input.className = 'answer-input correct';
     showFeedback('correct', '✅ 答對了！太棒了！🎉');
     updateScore();
-    // 自動模式：更新連對計數，可能升級
     if (isAutoMode) {
-      consWrong = 0;
-      consCorrect++;
-      if (consCorrect >= STREAK_UP) {
-        consCorrect = 0;
-        levelUp();
-        return; // levelUp() 內部含有 nextQuestion 呼叫
-      }
+      consWrong = 0; consCorrect++;
+      if (consCorrect >= STREAK_UP) { consCorrect = 0; levelUp(); return; }
     }
     setTimeout(nextQuestion, 800);
 
@@ -812,39 +900,61 @@ function handleSubmit() {
     if (!qAnswered) { incorrectCnt++; qAnswered = true; }
     input.className = 'answer-input incorrect';
     updateScore();
-
-    const numHint = isDictation ? `（數字：<strong>${currentNumber.toLocaleString()}</strong>）` : '';
+    const numHint = isDictation() ? `（數字：<strong>${currentNumber.toLocaleString()}</strong>）` : '';
     showFeedback('incorrect', `❌ 正確答案：<strong>${correct}</strong> ${numHint}`);
-
-    // 自動模式：更新連錯計數，可能降級
     if (isAutoMode) {
-      consCorrect = 0;
-      consWrong++;
-      if (consWrong >= STREAK_DOWN) {
-        consWrong = 0;
-        levelDown();
-        // 降級後仍等使用者點「下一題」
-      }
+      consCorrect = 0; consWrong++;
+      if (consWrong >= STREAK_DOWN) { consWrong = 0; levelDown(); }
     }
-
-    // 按鈕改為「下一題」
-    submitBtn.textContent  = '下一題 →';
-    submitBtn.className    = 'btn-submit next-mode';
+    renderStreakBar();
+    submitBtn.textContent = '下一題 →';
+    submitBtn.className   = 'btn-submit next-mode';
     submitBtn.dataset.mode = 'next';
-    submitBtn.onclick      = nextQuestion;
+    submitBtn.onclick      = () => { submitBtn.dataset.mode = ''; nextQuestion(); };
   }
 }
 
-/* ── 13. 自動模式升降級 ─────────────────────────────────────── */
+/* 重新輸入時清除錯誤樣式 */
+document.getElementById('answerInput').addEventListener('input', () => {
+  const input = document.getElementById('answerInput');
+  if (!input.className.includes('incorrect')) return;
+  input.className = 'answer-input';
+  hideFeedback();
+  const sb = document.getElementById('submitBtn');
+  if (sb.dataset.mode === 'next') {
+    sb.textContent = '確認答案 ✓'; sb.className = 'btn-submit';
+    sb.dataset.mode = ''; sb.onclick = handleSubmit;
+  }
+});
+
+document.getElementById('answerInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') handleSubmit();
+});
+
+/* ── 16. 重播音訊 ───────────────────────────────────────────── */
+function replayAudio() { speak(numberToWords(currentNumber)); }
+
+/* ── 17. 切換模式 ───────────────────────────────────────────── */
+function setMode(mode) {
+  gameMode = mode;
+  syncModeTabs();
+  rerenderQuestion();
+}
+
+function syncModeTabs() {
+  document.querySelectorAll('.mode-tab').forEach((t, i) => t.classList.toggle('active', i === gameMode));
+}
+
+/* ── 18. 自動模式升降級 ─────────────────────────────────────── */
 function levelUp() {
   if (autoLevelIdx < DIFFICULTIES.length - 1) {
     autoLevelIdx++;
     const next = DIFFICULTIES[autoLevelIdx];
     showToast('up', `🎉 升級！現在是「${next.emoji} ${next.name}」`);
   } else {
-    showToast('up', '🏆 你已達到最高難度！繼續加油！');
+    showToast('up', '🏆 已是最高難度！你太強了！');
   }
-  setTimeout(nextQuestion, 1200); // 留時間讓 toast 可見
+  setTimeout(nextQuestion, 1100);
 }
 
 function levelDown() {
@@ -853,20 +963,38 @@ function levelDown() {
     const prev = DIFFICULTIES[autoLevelIdx];
     showToast('down', `⬇️ 降回「${prev.emoji} ${prev.name}」，加油！`);
   }
-  // 降級後不自動前進，讓使用者看到正確答案後手動點「下一題」
 }
 
-/* ── 14. Toast 通知 ──────────────────────────────────────────── */
+/* ── 19. 連續點顯示（自動模式） ─────────────────────────────── */
+function renderStreakBar() {
+  const bar = document.getElementById('streakBar');
+  if (!isAutoMode) { bar.classList.remove('visible'); return; }
+  bar.classList.add('visible');
+
+  const label  = document.getElementById('streakLabel');
+  const dotsEl = document.getElementById('streakDots');
+
+  if (consCorrect > 0 || consWrong === 0) {
+    label.textContent = `再對 ${STREAK_UP - consCorrect} 題升一級`;
+    dotsEl.innerHTML = Array.from({ length: STREAK_UP }, (_, i) =>
+      `<div class="streak-dot ${i < consCorrect ? 'lit-correct' : ''}"></div>`).join('');
+  } else {
+    label.textContent = `再錯 ${STREAK_DOWN - consWrong} 題降一級`;
+    dotsEl.innerHTML = Array.from({ length: STREAK_DOWN }, (_, i) =>
+      `<div class="streak-dot ${i < consWrong ? 'lit-wrong' : ''}"></div>`).join('');
+  }
+}
+
+/* ── 20. Toast 通知 ──────────────────────────────────────────── */
 let toastTimer = null;
 function showToast(type, msg) {
   const t = document.getElementById('levelToast');
   if (toastTimer) clearTimeout(toastTimer);
-  t.textContent = msg;
-  t.className   = `level-toast ${type} show`;
-  toastTimer = setTimeout(() => { t.classList.remove('show'); }, 2400);
+  t.textContent = msg; t.className = `level-toast ${type} show`;
+  toastTimer = setTimeout(() => t.classList.remove('show'), 2400);
 }
 
-/* ── 15. 回饋顯示 ───────────────────────────────────────────── */
+/* ── 21. 回饋 ───────────────────────────────────────────────── */
 function showFeedback(type, html) {
   const fb = document.getElementById('feedback');
   fb.innerHTML = html;
@@ -874,38 +1002,20 @@ function showFeedback(type, html) {
 }
 function hideFeedback() {
   const fb = document.getElementById('feedback');
-  fb.className = 'feedback';
-  fb.innerHTML = '';
+  fb.className = 'feedback'; fb.innerHTML = '';
 }
 
-/* ── 16. 更新分數 ───────────────────────────────────────────── */
+/* ── 22. 分數 ───────────────────────────────────────────────── */
 function updateScore() {
   document.getElementById('scoreFooter').textContent =
     `答對：${correctCnt} ｜ 答錯：${incorrectCnt}`;
 }
 
-/* ── 17. 切換聽寫模式 ───────────────────────────────────────── */
-function toggleMode() {
-  isDictation = !isDictation;
-  const btn = document.getElementById('modeBtn');
-  btn.textContent = isDictation ? '📖 切換到「一般模式」' : '🎧 切換到「聽寫模式」';
-  btn.className   = isDictation ? 'btn-mode dictation' : 'btn-mode';
-  // 同一題重新顯示
-  nextQuestionSameNumber();
-}
-
-/* 切換模式時用同一個數字重新渲染（不推進題號） */
-function nextQuestionSameNumber() {
-  questionNum--; // 抵消 nextQuestion() 內的 ++
-  nextQuestion();
-}
-
-/* ── 18. 結果畫面 ───────────────────────────────────────────── */
+/* ── 23. 結果畫面 ───────────────────────────────────────────── */
 function showResults() {
   hide('gameScreen');
   const rs = document.getElementById('resultsScreen');
-  rs.style.display = 'block';
-  rs.classList.add('show');
+  rs.style.display = 'block'; rs.classList.add('show');
 
   const pct = Math.round((correctCnt / 100) * 100);
   document.getElementById('resScore').textContent   = `${correctCnt} / 100`;
@@ -914,59 +1024,54 @@ function showResults() {
   document.getElementById('resIncorrect').textContent = incorrectCnt;
 
   let emoji, msg;
-  if      (pct >= 90) { emoji = '🏆'; msg = '超級厲害！你是英文數字小達人！'; }
-  else if (pct >= 75) { emoji = '🌟'; msg = '非常好！再多練幾次你會更厲害！'; }
-  else if (pct >= 55) { emoji = '😊'; msg = '不錯喔！繼續加油，你做得很棒！'; }
-  else                { emoji = '💪'; msg = '加油！多練習幾次你一定會進步的！'; }
+  if      (pct >= 90) { emoji='🏆'; msg='超級厲害！你是英文數字小達人！'; }
+  else if (pct >= 75) { emoji='🌟'; msg='非常好！再多練幾次你會更厲害！'; }
+  else if (pct >= 55) { emoji='😊'; msg='不錯喔！繼續加油，你做得很棒！'; }
+  else                { emoji='💪'; msg='加油！多練習幾次你一定會進步的！'; }
   document.getElementById('resEmoji').textContent = emoji;
   document.getElementById('resMsg').textContent   = msg;
 }
 
-/* ── 19. 再來一次（相同難度） ───────────────────────────────── */
 function restartSameDiff() {
   document.getElementById('resultsScreen').classList.remove('show');
   document.getElementById('resultsScreen').style.display = 'none';
-  startGame(); // selectedDiffId 保持不變
+  startGame();
 }
 
-/* ── 20. 換難度（回開始畫面） ───────────────────────────────── */
 function goToStart() {
   document.getElementById('resultsScreen').classList.remove('show');
   document.getElementById('resultsScreen').style.display = 'none';
   show('startScreen');
-  // 清除舊選擇
   selectedDiffId = -1;
   document.querySelectorAll('.diff-card').forEach(el => el.classList.remove('active'));
   const btn = document.getElementById('startBtn');
-  btn.disabled   = true;
-  btn.textContent = '選擇難度後開始 →';
+  btn.disabled = true; btn.textContent = '選擇難度後開始 →';
 }
 
-/* ── 21. 顯示 / 隱藏工具 ────────────────────────────────────── */
-function show(id) { document.getElementById(id).style.display = ''; }
-function hide(id) { document.getElementById(id).style.display = 'none'; }
+/* ── 24. 工具 ───────────────────────────────────────────────── */
+function show(id)   { document.getElementById(id).style.display = ''; }
+function hide(id)   { document.getElementById(id).style.display = 'none'; }
+function showEl(id) { document.getElementById(id).style.display = ''; }
+function hideEl(id) { document.getElementById(id).style.display = 'none'; }
 
-/* ── 22. 鍵盤 Enter 送出 ────────────────────────────────────── */
-document.getElementById('answerInput').addEventListener('keydown', e => {
-  if (e.key === 'Enter') handleSubmit();
-});
+function fontSizeFor(n) {
+  const len = String(n).length;
+  if (len <= 2) return '5.5rem';
+  if (len <= 4) return '4rem';
+  if (len <= 6) return '2.8rem';
+  return '2.1rem';
+}
 
-/* 重新輸入時清除錯誤樣式，並恢復「確認」按鈕 */
-document.getElementById('answerInput').addEventListener('input', () => {
+function resetTypingUI() {
   const input = document.getElementById('answerInput');
-  if (!input.className.includes('incorrect')) return;
-  input.className = 'answer-input';
-  hideFeedback();
+  input.value = ''; input.className = 'answer-input';
   const sb = document.getElementById('submitBtn');
-  if (sb.dataset.mode === 'next') {
-    sb.textContent  = '確認答案 ✓';
-    sb.className    = 'btn-submit';
-    sb.dataset.mode = '';
-    sb.onclick      = handleSubmit;
-  }
-});
+  sb.textContent = '確認答案 ✓'; sb.className = 'btn-submit';
+  sb.dataset.mode = ''; sb.onclick = handleSubmit;
+  input.focus();
+}
 
-/* ── 23. 語音初始化（Chrome 需非同步載入 voices） ─────────── */
+/* ── 25. 語音初始化 ─────────────────────────────────────────── */
 if (window.speechSynthesis) {
   window.speechSynthesis.getVoices();
   window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
